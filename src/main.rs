@@ -1,6 +1,6 @@
 
 fn main() {
-    let balance: i32 = 0;
+    let mut balance: i32 = 0;
     balance = balance + 40;
     balance = balance + 15;
 
